@@ -1,0 +1,18 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+
+# Data & MLflow artifacts
+data/*.pdf
+mlruns/
+
+# Local learning guides & Agent workspace rules (excluded from portfolio repo)
+_learning/
+.antigravity/
+.agents/
